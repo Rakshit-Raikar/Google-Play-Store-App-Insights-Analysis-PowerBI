@@ -4,6 +4,10 @@ An interactive **Power BI** project that explores the Google Play Store
 app market through app-level analysis of installs, ratings, reviews,
 pricing, size, content ratings, categories, genres, and update history.
 
+<p align="center">
+  <img src="Dashboard.png" alt="Google Play store App Insights PowerBI Dashboard" width="1000">
+</p>
+
 ## Project Overview
 
 The objective of this project is to turn the Google Play Store dataset
