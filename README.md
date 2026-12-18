@@ -266,16 +266,15 @@ The report is designed to support exploration through:
 
 ``` text
 Google-Play-Store-App-Insights/
-│
-├── README.md
-├── data/
-│   └── Google_Play_App_Insights_Cleaned_Answers.xlsx
-├── powerbi/
-│   └── Google_Play_Store_App_Insights.pbix
-├── screenshots/
-│   └── dashboard-overview.png
-└── docs/
-    └── data-dictionary.md
+├── dataset/
+│   └── googleplaystore.csv
+│   └── googleplaystore_user_reviews.csv
+│   └── license.txt
+├── App Insights(PowerBI).docx
+├── App_Insights.pbix
+├── Dashboard.png
+├── googleplaystore.xlsx
+└── README.md
 ```
 
 Only include files in the repository that you are permitted to share. If
